@@ -1,0 +1,22 @@
+# Dependencies
+farmer-frontend/node_modules/
+farmer-frontend/.pnp
+farmer-frontend/.pnp.js
+
+# Testing
+farmer-frontend/coverage/
+
+# Production build
+farmer-frontend/build/
+farmer-frontend/dist/
+
+# Misc
+farmer-frontend/.DS_Store
+farmer-frontend/.env.local
+farmer-frontend/.env.development.local
+farmer-frontend/.env.test.local
+farmer-frontend/.env.production.local
+farmer-frontend/.cache/
+
+# VSCode settings
+farmer-frontend/.vscode/
